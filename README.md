@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Ananthan</h1>
+<h1 align="center">Hi 👋, I'm Anantha Krishnan</h1>
 
 <h3 align="center">
 Building AI systems that run locally, efficiently, and solve real-world problems.
